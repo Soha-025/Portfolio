@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-300">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soha Adnan Portfolio - Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'primary': '#4a4e3e',
+                        'secondary': '#f0e6d8',
+                        'accent': '#a18356',
+                        'dark-bg': '#1a1a1a',
+                        'dark-text': '#f0f0f0',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for the form to match the image's dark aesthetic */
+        .form-input {
+            background-color: #2D3748; /* Dark gray for light mode, will be overridden by dark:bg-gray-800 */
+            border: 1px solid #4A5568;
+            color: #E2E8F0;
+            padding: 0.75rem;
+            width: 100%;
+            border-radius: 0.375rem;
+            transition: all 0.3s;
+        }
+        .form-input::placeholder {
+            color: #718096;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #a18356;
+        }
+        .form-button {
+            background-color: #a18356;
+            color: #ffffff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.375rem;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .form-button:hover {
+            background-color: #8d754b;
+        }
+    </style>
+</head>
+
+<body class="bg-secondary text-primary dark:bg-dark-bg dark:text-dark-text transition-colors duration-300 font-sans">
+
+    <header class="flex justify-between items-center px-6 md:px-20 py-4 absolute top-0 left-0 w-full z-20 bg-secondary dark:bg-dark-bg transition-colors duration-300">
+        <div class="flex items-center space-x-2">
+            <span class="text-4xl font-serif font-bold text-accent">SOHA ADNAN</span>
+        </div>
+        <div class="flex items-center space-x-6">
+            <nav class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-accent transition">About Me</a>
+                <a href="index.html" class="hover:text-accent transition">Resume</a>
+                <a href="index.html" class="hover:text-accent transition">Contact</a>
+                <a href="project.html" class="text-accent transition">Projects</a>
+            </nav>
+            <button id="darkToggle" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-opacity-80 transition-all">
+                Toggle Theme
+            </button>
+        </div>
+    </header>
+
+    <div class="relative overflow-hidden pt-24 md:pt-32">
+        <img src="https://i.pinimg.com/1200x/1c/7b/03/1c7b03f75110427ef9cdea478ec6cf29.jpg" alt="Person holding a camera" class="w-full object-cover h-64 md:h-96 opacity-70">
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+            <h2 class="text-3xl md:text-4xl font-serif font-bold mb-2 text-white">CONTACT US</h2>
+            <p class="text-lg md:text-xl font-sans text-white">WE'D LOVE TO HEAR WHAT YOU THINK</p>
+        </div>
+    </div>
+
+    <section id="contact" class="bg-secondary dark:bg-dark-bg py-20 transition-colors duration-300">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-6 md:px-20">
+            <div class="space-y-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-2 text-accent">EMAIL US</h3>
+                    <a href="mailto:sohaadnan@example.com" class="text-primary dark:text-gray-400 hover:text-accent underline transition-colors duration-300">sohaadnan@example.com</a>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-2 text-accent">PHONE US</h3>
+                    <a href="tel:+921112223333" class="text-primary dark:text-gray-400 hover:text-accent underline transition-colors duration-300">+92 111 222 3333</a>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-2 text-accent">VISIT US</h3>
+                    <p class="text-primary dark:text-gray-400">121 Hali Street, Karachi 75530, Pakistan</p>
+                </div>
+                <div class="flex space-x-4 pt-4">
+                    <a href="#" class="text-primary dark:text-gray-400 hover:text-accent transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/soha-adnan-36b117349/" class="text-primary dark:text-gray-400 hover:text-accent transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://github.com/Soha-025" class="text-primary dark:text-gray-400 hover:text-accent transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 3c0-.58 0-1.28.31-2.06A7.05 7.05 0 0 0 22 10.37V19a2 2 0 0 1-2 2z"></path><path d="M12 19c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-serif font-bold mb-6 text-accent">LET'S WORK TOGETHER</h2>
+                <form class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="FIRST NAME *">
+                        <input type="text" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="LAST NAME *">
+                    </div>
+                    <div>
+                        <input type="email" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="EMAIL ADDRESS *">
+                    </div>
+                    <div>
+                        <input type="tel" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="PHONE NUMBER *">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="LOCATION *">
+                        <input type="date" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text">
+                    </div>
+                    <div>
+                        <input type="text" class="form-input bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="SUBJECT *">
+                    </div>
+                    <div>
+                        <textarea rows="4" class="form-input resize-none bg-secondary dark:bg-gray-800 border-primary dark:border-gray-700 text-primary dark:text-dark-text" placeholder="DETAILS *"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="form-button bg-accent hover:bg-opacity-80">SUBMIT</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const toggleBtn = document.getElementById("darkToggle");
+        const html = document.documentElement;
+
+        // Load preference from localStorage
+        if (localStorage.getItem("theme") === "dark") {
+            html.classList.add("dark");
+        }
+
+        toggleBtn.addEventListener("click", () => {
+            html.classList.toggle("dark");
+            if (html.classList.contains("dark")) {
+                localStorage.setItem("theme", "dark");
+            } else {
+                localStorage.setItem("theme", "light");
+            }
+        });
+    </script>
+</body>
+</html>
